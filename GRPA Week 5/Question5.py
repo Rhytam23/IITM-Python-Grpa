@@ -1,4 +1,3 @@
-'''
 import random
 def generate_student_data(n_students, courses, cities, random_seed=42):
     '''
@@ -12,7 +11,7 @@ def generate_student_data(n_students, courses, cities, random_seed=42):
       }
       for i in range(1,n_students+1)
     ]
-'''
+
 from collections import Counter
 def groupby(data:list, key:callable):
     '''
